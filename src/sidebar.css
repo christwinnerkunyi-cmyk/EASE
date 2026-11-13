@@ -114,3 +114,24 @@
   color: #963eea;
   font-weight: 600;
 }
+
+
+.admin-container {
+  position: relative;
+}
+
+.dropdown-menu {
+  display: none;
+}
+
+.admin-container:hover .dropdown-menu {
+  display: block;
+}
+
+.dropdown-arrow {
+  transition: transform 0.3s ease;
+}
+
+.admin-container:hover .dropdown-arrow {
+  transform: rotate(180deg);
+}

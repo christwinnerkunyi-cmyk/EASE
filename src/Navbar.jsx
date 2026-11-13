@@ -1,4 +1,3 @@
-import { useState } from "react";
 
 import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
 
@@ -18,7 +17,6 @@ import "./Navbar.css";
 
 function Navbar({ onMenuClick }) {
 
-  const [dropDown, setDropDown] = useState(false);
 
   return (
     <nav className="navbar">
@@ -50,23 +48,23 @@ function Navbar({ onMenuClick }) {
 
         <div className="admin-container">
 
-          <div className="admin-photo" onClick={() => setDropDown(!dropDown)}>
+          <div className="admin-photo" >
 
             <img src="/download (6).jpg" alt="admin-photo" />
 
             <h3>Christ Winner<br /><span style={{ fontWeight: "100", fontSize: "small" }}>Admin</span></h3>
 
-            <span className={`dropdown-arrow ${dropDown ? "open" : ""}`}><FontAwesomeIcon icon={faChevronDown}></FontAwesomeIcon></span>
+            <span className="dropdown-arrow" ><FontAwesomeIcon icon={faChevronDown}></FontAwesomeIcon></span>
 
           </div>
 
-          {dropDown ? (
+          
             <div className="dropdown-menu">
               <p>  <FontAwesomeIcon icon={faUser} /> My Profile</p>
               <p>  <FontAwesomeIcon icon={faGear} /> Account Setting</p>
               <p>  <FontAwesomeIcon icon={faRightFromBracket} /> Logout</p>
             </div>
-          ) : null}
+          
 
 
         </div>
