@@ -2,6 +2,8 @@
 import { useState } from "react";
 import Navbar from "./Navbar.jsx";
 import Sidebar from "./Sidebar.jsx";
+import Dashboard from "./Dashboard.jsx";
+import "./App.css"
 
 function App() {
   const [sidebarOpen, setSidebarOpen] = useState(true);
@@ -16,7 +18,13 @@ function App() {
 
       <div className="app-body">
         {sidebarOpen && <Sidebar />}
+
+      <div className="main-content">
+        <Dashboard/>
       </div>
+
+      </div>
+
     </div>
   );
 }
