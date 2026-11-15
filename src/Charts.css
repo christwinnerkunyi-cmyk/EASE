@@ -1,5 +1,212 @@
+
+/* Main charts layout */
+.charts-container {
+  display: flex;
+  gap: 10px;
+  width: 100%;
+  margin-top: 20px;
+  align-items: stretch;
+  justify-content: center;
+  /* background-color: aquamarine; */
+}
+
+/* First chart container */
+.exam-result {
+  flex: 3;
+  min-width: 0;
+  background-color: #FFFFFF;
+  padding: 20px;
+  border-radius: 10px;
+  box-sizing: border-box;
+}
+
+/* Second chart container */
+.students-overview {
+  flex: 2;
+  min-width: 0;
+  background-color: #FFFFFF;
+  padding: 20px;
+  border-radius: 10px;
+  box-sizing: border-box;
+  /* margin-left: 1rem; */
+}
+
+/* Chart headings */
+.chart-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.chart-header h3 {
+  font-weight: 500;
+}
+
+.chart-header p {
+  margin-top: 5px;
+  font-size: 13px;
+}
+
+/* Examination chart legend */
+.chart-legend {
+  display: flex;
+  gap: 15px;
+  font-size: 13px;
+}
+
+.teacher-legend {
+  color: #6717C4;
+}
+
+.student-legend-color {
+  color: #FE801B;
+}
+
+/* Bar chart */
 .bar-chart {
   width: 100%;
   height: 300px;
   margin-top: 20px;
+}
+
+/* Three-dot menu */
+.chart-menu {
+  border: none;
+  background: transparent;
+  font-size: 24px;
+  cursor: pointer;
+}
+
+/* Shared circular chart container */
+.student-chart {
+  width: 220px;
+  height: 220px;
+  position: relative;
+  margin: 25px auto 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Outer purple ring */
+.outer-ring {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  border-radius: 50%;
+}
+
+/* Outer purple empty track */
+.outer-ring-track {
+  position: absolute;
+  inset: 0;
+  border-radius: 50%;
+  background-color: #EDE1FC;
+}
+
+/* White wrapper for inner ring */
+.inner-ring-wrapper {
+  position: absolute;
+  width: 76%;
+  height: 76%;
+  border-radius: 50%;
+  background-color: #FFFFFF;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 7px;
+  box-sizing: border-box;
+  z-index: 1;
+}
+
+/* Inner orange ring */
+.inner-ring {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  border-radius: 50%;
+}
+
+/* Inner orange empty track */
+.inner-ring-track {
+  position: absolute;
+  inset: 0;
+  border-radius: 50%;
+  background-color: #FCE8DA;
+}
+
+/* Recharts positioning */
+.outer-ring .recharts-responsive-container,
+.inner-ring .recharts-responsive-container {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  
+}
+
+/* Centre total */
+.student-total {
+  position: absolute;
+  z-index: 2;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  pointer-events: none;
+}
+
+.student-total span {
+  font-size: 13px;
+}
+
+.student-total strong {
+  font-size: 23px;
+  font-weight: 700;
+}
+
+/* Male and female legend */
+.student-legend {
+  display: flex;
+  justify-content: center;
+  gap: 25px;
+  font-size: 13px;
+  margin-top: 20px;
+}
+
+.student-legend span:first-child {
+  color: #6717C4;
+}
+
+.student-legend span:last-child {
+  color: #FE801B;
+}
+
+/* Responsive layout */
+@media (max-width: 900px) {
+  .charts-container {
+    flex-direction: column;
+  }
+
+  .exam-result,
+  .students-overview {
+    width: 100%;
+  }
+}
+
+@media (max-width: 500px) {
+  .chart-header {
+    flex-wrap: wrap;
+    gap: 10px;
+  }
+
+  .chart-legend {
+    gap: 10px;
+  }
+
+  .bar-chart {
+    height: 260px;
+  }
 }

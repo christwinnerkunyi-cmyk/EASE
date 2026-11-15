@@ -135,3 +135,17 @@
 .admin-container:hover .dropdown-arrow {
   transform: rotate(180deg);
 }
+
+@media (max-width: 900px) {
+  .sidebar {
+    position: fixed;
+    top: 70px;
+    left: 0;
+    width: 220px;
+    min-width: 220px;
+    height: calc(100vh - 70px);
+    overflow-y: auto;
+    z-index: 1000;
+    box-shadow: 2px 0 10px rgba(0, 0, 0, 0.1);
+  }
+}

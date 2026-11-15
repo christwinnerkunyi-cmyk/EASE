@@ -18,7 +18,7 @@ import {
   faBook
 } from "@fortawesome/free-solid-svg-icons";
 
-import "./sidebar.css";
+import "./Sidebar.css";
 
 function Sidebar() {
   const [openMenu, setOpenMenu] = useState(null);

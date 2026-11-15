@@ -26,7 +26,7 @@ function Dashboard() {
     },
     {
       title: "Teachers",
-      number: "850",
+      number: "8.50K",
       icon: faChalkboardUser,
       background: "#E5F5FF",
       iconColor: "#6FC7FF",
@@ -34,7 +34,7 @@ function Dashboard() {
     },
     {
       title: "Parents",
-      number: "950",
+      number: "950K",
       icon: faUsers,
       background: "#FFF0E5",
       iconColor: "#F39C12",
@@ -42,7 +42,7 @@ function Dashboard() {
     },
     {
       title: "Earnings",
-      number: "2.5M",
+      number: "2.5$",
       icon: faWallet,
       background: "#E5F8EF",
       iconColor: "#27AE60",
@@ -51,42 +51,44 @@ function Dashboard() {
   ];
 
   return (
-    <div className="dashboard-container">
+    <>
+      <div className="dashboard-container">
 
-      <h3>Admin Dashboard</h3>
+        <h3>Admin Dashboard</h3>
 
-      <div className="cards-holder">
+        <div className="cards-holder">
 
-        {dashboardCards.map((card) => (
-          <div
-            className="stat-card"
-            key={card.title}
-            style={{
-              backgroundColor: card.background,
-              "--card-shadow": card.shadowColor
-            }}
-          >
-
-            <div className="left-side">
-              <p className="text">{card.title}</p>
-              <p className="number">{card.number}</p>
-            </div>
-
+          {dashboardCards.map((card) => (
             <div
-              className="right-side"
-              style={{ color: card.iconColor }}
+              className="stat-card"
+              key={card.title}
+              style={{
+                backgroundColor: card.background,
+                "--card-shadow": card.shadowColor
+              }}
             >
-              <FontAwesomeIcon icon={card.icon} />
-            </div>
 
-          </div>
-        ))}
+              <div className="left-side">
+                <p className="text">{card.title}</p>
+                <p className="number">{card.number}</p>
+              </div>
+
+              <div
+                className="right-side"
+                style={{ color: card.iconColor }}
+              >
+                <FontAwesomeIcon icon={card.icon} />
+              </div>
+
+            </div>
+          ))}
+
+        </div>
+
 
       </div>
-
-
-      <Charts />
-    </div>
+        <Charts />
+    </>
   );
 }
 
