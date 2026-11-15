@@ -10,6 +10,8 @@ import {
 
 import "./Dashboard.css";
 
+import Charts from "./Charts.jsx";
+
 function Dashboard() {
 
   // Information for all four dashboard cards
@@ -82,6 +84,8 @@ function Dashboard() {
 
       </div>
 
+
+      <Charts />
     </div>
   );
 }
