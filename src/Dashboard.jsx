@@ -11,6 +11,7 @@ import {
 import "./Dashboard.css";
 
 import Charts from "./Charts.jsx";
+import StudentResults from "./StudentResults.jsx";
 
 function Dashboard() {
 
@@ -88,6 +89,7 @@ function Dashboard() {
 
       </div>
         <Charts />
+        <StudentResults/>
     </>
   );
 }
