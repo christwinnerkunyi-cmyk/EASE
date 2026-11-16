@@ -8,6 +8,7 @@ import {
 
 import "./StudentResults.css"
 
+
 function StudentResults() {
 
   return (
@@ -15,35 +16,24 @@ function StudentResults() {
       <div className="star-students">
 
         <h2>Star Students</h2>
+        <tr>
+          <input type="checkbox" />
 
-        <table>
-          <thead>
-            <tr>
-              <th>Name</th>
-              <th>ID</th>
-              <th>Marks</th>
-              <th>Percentage</th>
-              <th>Year</th>
+        <img src={student.avatar} alt={student.name} />
 
-              <th> <FontAwesomeIcon icon={faEllipsisVertical} /></th>
-            </tr>
-          </thead>
+        <span>{student.name}</span>
 
-          <tbody>
-            <tr>
-              <td>
-                <input type="checkbox" />
-              </td>
-              <td>John Smith</td>
-              <td>ST001</td>
-              <td>185</td>
-              <td>92.5%</td>
-              <td>2026</td>
-              <td></td>
-            </tr>
-          </tbody>
+        <span>{student.id}</span>
 
-        </table>
+        <span>{student.Marks}</span>
+
+        <span>{student.percent}</span>
+
+        <span>{student.year}</span>
+
+
+        </tr>
+
 
       </div>
 

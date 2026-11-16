@@ -13,6 +13,59 @@ import "./Dashboard.css";
 import Charts from "./Charts.jsx";
 import StudentResults from "./StudentResults.jsx";
 
+const students = [
+  {
+    id: "PRE123",
+    name: "John Miller",
+    Marks: 1285,
+    percent: "98%",
+    year: 2014,
+    avatar: "/download (2).jpg"
+
+  },
+  {
+    id: "PRE124",
+    name: "Jimmy ",
+    Marks: 1265,
+    percent: "95%",
+    year: 2014,
+    avatar: "/download (6).jpg"
+  },
+  {
+    id: "PRE125",
+    name: "joy Bright",
+    Marks: 1475,
+    percent: "96%",
+    year: 2014,
+    avatar: "/download (5).jpg"
+  },
+  {
+    id: "PRE152",
+    name: "Bradly Ham",
+    Marks: 1205,
+    percent: "983%",
+    year: 2014,
+    avatar: "/download (1).jpg"
+  },
+  {
+    id: "PRE323",
+    name: "Miller Cather",
+    Marks: 1185,
+    percent: "90%",
+    year: 2014,
+    avatar: "/Young black Excellence.jpg"
+  },
+  {
+    id: "PRE193",
+    name: "Emilia Jones",
+    Marks: 1500,
+    percent: "99%",
+    year: 2014,
+    avatar: "/download (5).jpg"
+  },
+];
+
+
 function Dashboard() {
 
   // Information for all four dashboard cards
@@ -88,8 +141,36 @@ function Dashboard() {
 
 
       </div>
-        <Charts />
-        <StudentResults/>
+      <Charts />
+
+      {/* {students section} */}
+
+
+      <table className="students-table">
+        <thead>
+          <tr>
+            <th>Name</th>
+            <th>ID</th>
+            <th>Marks</th>
+            <th>Percentage</th>
+            <th>Year</th>
+
+            <th> <FontAwesomeIcon icon={faEllipsisVertical} /></th>
+          </tr>
+        </thead>
+
+        <tbody>
+          {students.map((student) =>
+           (
+            <StudentResults 
+            key={students.id}
+            student={student}
+            />
+           ))}
+
+        </tbody>
+
+      </table>
     </>
   );
 }
