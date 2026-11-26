@@ -21,11 +21,10 @@ const students = [
     percent: "98%",
     year: 2014,
     avatar: "/download (2).jpg"
-
   },
   {
     id: "PRE124",
-    name: "Jimmy ",
+    name: "Jimmy",
     Marks: 1265,
     percent: "95%",
     year: 2014,
@@ -33,7 +32,7 @@ const students = [
   },
   {
     id: "PRE125",
-    name: "joy Bright",
+    name: "Joy Bright",
     Marks: 1475,
     percent: "96%",
     year: 2014,
@@ -43,7 +42,7 @@ const students = [
     id: "PRE152",
     name: "Bradly Ham",
     Marks: 1205,
-    percent: "983%",
+    percent: "83%",
     year: 2014,
     avatar: "/download (1).jpg"
   },
@@ -62,9 +61,8 @@ const students = [
     percent: "99%",
     year: 2014,
     avatar: "/download (5).jpg"
-  },
+  }
 ];
-
 
 function Dashboard() {
 
@@ -139,38 +137,14 @@ function Dashboard() {
 
         </div>
 
-
       </div>
+
+      {/* Dashboard charts */}
       <Charts />
 
-      {/* {students section} */}
+      {/* Star Students and All Exam Results */}
+      <StudentResults students={students} />
 
-
-      <table className="students-table">
-        <thead>
-          <tr>
-            <th>Name</th>
-            <th>ID</th>
-            <th>Marks</th>
-            <th>Percentage</th>
-            <th>Year</th>
-
-            <th> <FontAwesomeIcon icon={faEllipsisVertical} /></th>
-          </tr>
-        </thead>
-
-        <tbody>
-          {students.map((student) =>
-           (
-            <StudentResults 
-            key={students.id}
-            student={student}
-            />
-           ))}
-
-        </tbody>
-
-      </table>
     </>
   );
 }

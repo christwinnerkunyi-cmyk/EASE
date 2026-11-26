@@ -1,4 +1,6 @@
+
 import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
+
 import {
   faEllipsisVertical,
   faChalkboardUser,
@@ -6,52 +8,92 @@ import {
   faUserGraduate
 } from "@fortawesome/free-solid-svg-icons";
 
-import "./StudentResults.css"
+import "./StudentResults.css";
 
-
-function StudentResults() {
+function StudentResults({ students }) {
 
   return (
     <div className="student-result-container">
+
+      {/* Left panel: Star Students */}
       <div className="star-students">
 
         <h2>Star Students</h2>
-        <tr>
-          <input type="checkbox" />
 
-        <img src={student.avatar} alt={student.name} />
+        <table className="students-table">
 
-        <span>{student.name}</span>
+          <thead>
+            <tr>
+              <th></th>
+              <th>Name</th>
+              <th>ID</th>
+              <th>Marks</th>
+              <th>Percentage</th>
+              <th>Year</th>
+              <th>
+                <FontAwesomeIcon icon={faEllipsisVertical} />
+              </th>
+            </tr>
+          </thead>
 
-        <span>{student.id}</span>
+          <tbody>
 
-        <span>{student.Marks}</span>
+            {students.map((student) => (
+              <tr key={student.id}>
 
-        <span>{student.percent}</span>
+                <td>
+                  <input type="checkbox" />
+                </td>
 
-        <span>{student.year}</span>
+                <td className="student-name">
+                  <img
+                    src={student.avatar}
+                    alt={student.name}
+                  />
+                  <span>{student.name}</span>
+                </td>
 
+                <td>{student.id}</td>
 
-        </tr>
+                <td>{student.Marks}</td>
 
+                <td>{student.percent}</td>
+
+                <td>{student.year}</td>
+
+                <td>
+                  <FontAwesomeIcon icon={faEllipsisVertical} />
+                </td>
+
+              </tr>
+            ))}
+
+          </tbody>
+
+        </table>
 
       </div>
 
+
+      {/* Right panel: All Exam Results */}
       <div className="exam-results">
 
-        <span>
+        <span className="exam-results-header">
 
           <h3>All Exam Results</h3>
+
           <FontAwesomeIcon icon={faEllipsisVertical} />
 
         </span>
 
+
+        {/* New Teacher */}
         <div className="new-teacher">
 
           <FontAwesomeIcon icon={faChalkboardUser} />
 
           <span className="text">
-            <h4>NewTeacher</h4>
+            <h4>New Teacher</h4>
             <p>Lorem ipsum dolor sit amet.</p>
           </span>
 
@@ -59,12 +101,14 @@ function StudentResults() {
 
         </div>
 
+
+        {/* Fees Structure */}
         <div className="Fees">
 
           <FontAwesomeIcon icon={faWallet} />
 
           <span className="text">
-            <h4>FeesStructure</h4>
+            <h4>Fees Structure</h4>
             <p>Lorem ipsum dolor sit amet.</p>
           </span>
 
@@ -72,16 +116,18 @@ function StudentResults() {
 
         </div>
 
+
+        {/* New Student */}
         <div className="new-course">
 
           <FontAwesomeIcon icon={faUserGraduate} />
 
           <span className="text">
-            <h4>New Teacher</h4>
+            <h4>New Student</h4>
             <p>Lorem ipsum dolor sit amet.</p>
           </span>
 
-          <p>24Sep2023</p>
+          <p>24 Sep 2023</p>
 
         </div>
 
@@ -90,6 +136,5 @@ function StudentResults() {
     </div>
   );
 }
-
 
 export default StudentResults;

@@ -1,0 +1,257 @@
+
+/* ==========================
+   MAIN CONTAINER
+========================== */
+
+.student-result-container {
+  display: flex;
+  gap: 10px;
+  width: 100%;
+  margin-top: 10px;
+  align-items: stretch;
+  box-sizing: border-box;
+}
+
+/* ==========================
+   STAR STUDENTS PANEL
+========================== */
+
+.star-students {
+  flex: 3;
+  min-width: 0;
+  background: #FFFFFF;
+  padding: 15px;
+  border-radius: 10px;
+  box-sizing: border-box;
+}
+
+.star-students h2 {
+  font-size: 16px;
+  font-weight: 600;
+  color: #171717;
+  margin-bottom: 15px;
+}
+
+/* ==========================
+   STUDENTS TABLE
+========================== */
+
+.students-table {
+  width: 100%;
+  border-collapse: separate;
+  border-spacing: 0 3px;
+  text-align: left;
+}
+
+.students-table th {
+  font-size: 12px;
+  font-weight: 500;
+  color: #555555;
+  padding: 10px 8px;
+  border-bottom: 1px solid #E5E5E5;
+  white-space: nowrap;
+}
+
+.students-table td {
+  font-size: 13px;
+  font-weight: 400;
+  color: #333333;
+  padding: 11px 8px;
+  border-bottom: 1px solid #EEEEEE;
+  white-space: nowrap;
+  vertical-align: middle;
+  background: #FFFFFF;
+}
+
+/* ==========================
+   STUDENT ROW HOVER
+========================== */
+
+.students-table tbody tr {
+  transition: box-shadow 0.2s ease;
+}
+
+.students-table tbody tr:hover {
+  box-shadow: 0 3px 12px rgba(0, 0, 0, 0.13);
+}
+
+.students-table tbody tr:hover td {
+  background-color: #FFFFFF;
+}
+
+/* ==========================
+   CHECKBOX
+========================== */
+
+.students-table input {
+  width: 14px;
+  height: 14px;
+  cursor: pointer;
+  accent-color: #8B12D8;
+}
+
+/* ==========================
+   STUDENT NAME AND IMAGE
+========================== */
+
+.student-name {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+}
+
+.student-name img {
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  object-fit: cover;
+  flex-shrink: 0;
+}
+
+.student-name span {
+  font-size: 13px;
+  font-weight: 500;
+  color: #292929;
+}
+
+/* ==========================
+   ALL EXAM RESULTS PANEL
+========================== */
+
+.exam-results {
+  flex: 2;
+  min-width: 0;
+  background: #FFFFFF;
+  padding: 15px;
+  border-radius: 10px;
+  box-sizing: border-box;
+}
+
+/* Panel heading */
+
+.exam-results-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 15px;
+  color: #222222;
+}
+
+.exam-results-header h3 {
+  font-size: 16px;
+  font-weight: 600;
+  color: #171717;
+}
+
+.exam-results-header svg {
+  font-size: 14px;
+  color: #444444;
+  cursor: pointer;
+}
+
+/* ==========================
+   ACTIVITY ITEMS
+========================== */
+
+.new-teacher,
+.Fees,
+.new-course {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 11px 0;
+  border-bottom: 1px solid #EEEEEE;
+}
+
+.new-course {
+  border-bottom: none;
+}
+
+/* Activity icons */
+
+.new-teacher > svg,
+.Fees > svg,
+.new-course > svg {
+  font-size: 15px;
+  padding: 8px;
+  border-radius: 6px;
+  flex-shrink: 0;
+}
+
+/* Individual icon backgrounds */
+
+.new-teacher > svg {
+  background: #E5F5FF;
+  color: #2196F3;
+}
+
+.Fees > svg {
+  background: #FFE8EE;
+  color: #F05B82;
+}
+
+.new-course > svg {
+  background: #DFF8F2;
+  color: #24B99B;
+}
+
+/* ==========================
+   ACTIVITY TEXT
+========================== */
+
+.exam-results .text {
+  flex: 1;
+  min-width: 0;
+}
+
+.exam-results .text h4 {
+  font-size: 13px;
+  font-weight: 600;
+  color: #292929;
+  margin-bottom: 5px;
+}
+
+.exam-results .text p {
+  font-size: 11px;
+  font-weight: 400;
+  color: #777777;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+/* Activity dates */
+
+.new-teacher > p,
+.Fees > p,
+.new-course > p {
+  font-size: 11px;
+  font-weight: 400;
+  color: #666666;
+  white-space: nowrap;
+}
+
+/* ==========================
+   RESPONSIVE DESIGN
+========================== */
+
+@media (max-width: 900px) {
+
+  .student-result-container {
+    flex-direction: column;
+  }
+
+  .star-students,
+  .exam-results {
+    width: 100%;
+  }
+
+  .star-students {
+    overflow-x: auto;
+  }
+
+  .students-table {
+    min-width: 550px;
+  }
+
+}
